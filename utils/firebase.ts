@@ -6,13 +6,13 @@ import { getFirestore } from 'firebase/firestore';
 import { Platform } from 'react-native';
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDUhp__O5igyRIZHo1UvkNTrX35R-BBTNM",
-  authDomain: "geoattendance-abc4b.firebaseapp.com",
-  projectId: "geoattendance-abc4b",
-  storageBucket: "geoattendance-abc4b.firebasestorage.app",
-  messagingSenderId: "389344149996",
-  appId: "1:389344149996:web:cdf254cac1d202216340c9",
-  measurementId: "G-C2S2NH4Y16"
+  apiKey: " ",
+  authDomain: " ",
+  projectId: " ",
+  storageBucket: " ",
+  messagingSenderId: " ",
+  appId: " ",
+  measurementId: " "
 };
 
 const app = initializeApp(firebaseConfig);
